@@ -1,24 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useContext } from "react";
+import Header from "./components/Header";
+import MovieList from "./components/MovieList";
+import Reservations from "./components/Reservations";
+import PaymentForm from "./components/PaymentForm";
+import { MovieProvider, MovieContext } from "./context/MovieContext";
+import "./App.css";
+
+function MainContent() {
+  const { showPayment } = useContext(MovieContext);
+
+  return (
+    <div className="App">
+      <Header />
+      {showPayment ? <PaymentForm /> : <>
+        <Reservations />
+        <MovieList />
+      </>}
+    </div>
+  );
+}
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <MovieProvider>
+      <MainContent />
+    </MovieProvider>
   );
 }
 

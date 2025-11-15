@@ -1,0 +1,70 @@
+.payment-container {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.payment-container h2 {
+  color: #e50914;
+  margin-bottom: 20px;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-form label {
+  text-align: left;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.payment-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  font-size: 1rem;
+}
+
+.payment-form input:focus {
+  outline: 2px solid #e50914;
+}
+
+.payment-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.payment-form button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.payment-form button:hover {
+  background-color: #b0060f;
+}
+
+.payment-form .cancel {
+  background-color: gray;
+}
+
+.payment-form .cancel:hover {
+  background-color: #555;
+}
